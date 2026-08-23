@@ -1,0 +1,15 @@
+food.parquet
+*.parquet
+*.npy
+*.tsv
+foodprox_env/
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
+*_GlobalModel.pkl
+Global_2026_*.csv
+Filtered_OFF.csv
+Embeddings/*.tsv
+*.tsv
+Embeddings/Global_2026_bert_embeddings.tsv
+Embeddings/*.tsv
